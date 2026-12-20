@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nostra Tactics 3">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<title>Nostra Tactics 3</title>
+<meta name="claude:search" content="Nostra Tactics 3 main menu, campaign select and Free mode, with a test battle on Nostra Tactics 2's engine (The Expedition of Aridaxx), a dark sci-fi war game styled as a 2004 console title, ©2004 NOSTRAVECTOR. Darius Ancin stands on a holographic war table between four black and blood-red standards. Campaigns: Human, Erisian, Chompy, Timpur, Grek and a hidden Catharsis. Free mode: the Wanderer and Darius Ancin, with weapons and stats, and two secret characters: Haksal Chompjak, once every campaign is open, and Josiah Richards, the Prime Secretary, once every campaign is finished. Each speaks Nostra Tactics 2's combat lines in their recorded voice. Options: difficulty, music and effects volume, picture and screen shape, as in Nostra Tactics 2. Codex: Darius Ancin and the playable characters, with their 3D models turning on the war table. Backdrop: the Bastion of Carax under a black hole. Blood-red UI, CRT filter.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="tv" tabindex="0" role="application" aria-label="Nostra Tactics 3. Arrow keys choose, Enter confirms, Escape goes back."></canvas>
+<!-- battles draw here, over the menu, while one runs (js/battle.bundle.js, loaded the first time a battle is chosen) -->
+<canvas id="tvb" tabindex="0" role="application" aria-label="Nostra Tactics 3 battle. Arrow keys choose, Enter confirms, Escape goes back." hidden></canvas>
+<p id="turn" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/></svg>Turn your phone sideways</p>
+<p id="say" aria-live="polite"></p>
+<p id="err" hidden>Nostra Tactics 3 needs WebGL 2. Turn on hardware acceleration in your browser settings, or open the game in a current version of Chrome, Edge or Firefox.</p>
+<script src="js/gl.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/rig.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/lines.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/codex.js"></script>
+<script src="assets/darius.js"></script>
+<script src="assets/ui.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
